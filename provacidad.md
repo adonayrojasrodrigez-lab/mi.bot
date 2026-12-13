@@ -1,28 +1,9 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Política de Privacidad – [NOMBRE DEL BOT]</title>
-<style>
-  :root { --bg:#ffffff; --fg:#1f2328; --muted:#59636e; --accent:#5865f2; }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg:#1e1f22; --fg:#e3e5e8; --muted:#9aa0a6; --accent:#8c96ff; }
-  }
-  body { background:var(--bg); color:var(--fg); font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; line-height:1.65; margin:0; }
-  main { max-width:720px; margin:0 auto; padding:32px 20px 64px; }
-  h1 { font-size:1.8rem; margin-bottom:4px; }
-  h2 { font-size:1.2rem; margin-top:32px; color:var(--accent); }
-  .fecha { color:var(--muted); margin-top:0; }
-  li { margin-bottom:6px; }
-</style>
-</head>
-<body>
-<main>
-  <h1>Política de Privacidad</h1>
-  <p class="fecha">[NOMBRE DEL BOT] · Última actualización: 13 de diciembre de 2026</p>
 
-  <p>Esta Política explica qué información usa <strong>[NOMBRE DEL BOT]</strong> (“el bot”) cuando lo agregas a un servidor de Discord y cómo la tratamos. Al usar el bot aceptas esta Política.</p>
+  <h1>Política de Privacidad</h1>
+  <p class="fecha">[Echoes 𝙶𝙰𝙽𝙶 💿] · Última actualización: 13 de diciembre de 2026</p>
+  
+
+  <p>Esta Política explica qué información usa <strong>[Echoes 𝙶𝙰𝙽𝙶 💿]</strong> (“el bot”) cuando lo agregas a un servidor de Discord y cómo la tratamos. Al usar el bot aceptas esta Política.</p>
 
   <h2>1. Información que se usa</h2>
   <p>El bot solo accede a lo necesario para funcionar:</p>
@@ -55,7 +36,7 @@
   <p>Podemos actualizar esta Política cuando el bot cambie. La fecha de “última actualización” indica la versión vigente.</p>
 
   <h2>9. Contacto</h2>
-  <p>Para cualquier pregunta sobre esta Política: <strong>[TU CORREO O USUARIO DE DISCORD]</strong></p>
+  <p>Para cualquier pregunta sobre esta Política: <strong>[parker064600]</strong></p>
 </main>
 </body>
 </html>
